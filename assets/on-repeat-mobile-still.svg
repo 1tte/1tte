@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="88" viewBox="0 0 540 88" role="img" aria-labelledby="track">
+<title id="track">On repeat · 言って。 by Yorushika · 180 BPM</title>
+<style>
+text{font-family:Arial,'Hiragino Kaku Gothic ProN','Noto Sans CJK JP',sans-serif}
+</style>
+<defs>
+ <linearGradient id="base"><stop stop-color="#111e45"/><stop offset=".68" stop-color="#202d57"/><stop offset="1" stop-color="#283152"/></linearGradient>
+ <linearGradient id="played"><stop stop-color="#ff946d"/><stop offset="1" stop-color="#ffe1a7"/></linearGradient>
+ <clipPath id="mask"><rect class="head" x="120" y="-32" width="427" height="64"/></clipPath>
+
+</defs>
+<rect width="960" height="94" fill="url(#base)"/>
+<g transform="translate(48 44) scale(.78)"><circle r="42" fill="#0a1023" stroke="#536187" stroke-width=".9"/>
+<g stroke-width=".65" fill="none" stroke="#303959">
+<circle r="40"/><circle r="37.6"/><circle r="35.2"/><circle r="32.8"/><circle r="30.4"/><circle r="28"/><circle r="25.6"/><circle r="23.2"/><circle r="20.8"/><circle r="18.400000000000002"/>
+</g>
+<g fill="#b3c9ff" opacity=".15"><path d="M-31-27 A41 41 0 0 1-10-39.8 L0 0Z"/><path d="M31 27A41 41 0 0 1 10 39.8L0 0Z"/></g>
+<circle r="16.4" fill="#ff9a68"/>
+<g class="spin">
+<path d="M-15.7 0a15.7 15.7 0 0 0 31.4 0Z" fill="#ca504b"/>
+<path d="M-11 5Q0 8 11 5M-7 9H7" stroke="#ff9a68" stroke-width="1.5" fill="none"/>
+<circle cx="0" cy="-10" r="3.8" fill="#fff1cc"/>
+</g>
+<circle r="3.2" fill="#12192b" stroke="#fff1cc" stroke-width=".7"/></g>
+<text x="96" y="33" fill="#ffb387" font-size="17" font-weight="bold" letter-spacing="3.3">ON REPEAT</text>
+<text x="95" y="66" font-size="26" font-weight="700" fill="#fff8ea">言って。</text>
+<text x="200" y="66" font-size="25" fill="#f9ebdf">Yorushika</text>
+<g transform="translate(350 44) scale(1.15)" fill="#ffb185"><rect class="eq" x="0" y="-9.5" width="4.4" height="19" rx="2"/><rect class="eq" x="7" y="-17" width="4.4" height="34" rx="2"/><rect class="eq" x="14" y="-12.5" width="4.4" height="25" rx="2"/><rect class="eq" x="21" y="-19.5" width="4.4" height="39" rx="2"/><rect class="eq" x="28" y="-8.5" width="4.4" height="17" rx="2"/></g>
+<text x="414" y="53" fill="#fff1d6" font-size="26" font-weight="700">180<tspan fill="#c6d0ea" font-size="19" letter-spacing="1.2"> BPM</tspan></text>
+</svg>
